@@ -1,0 +1,17 @@
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+matplotlib>=3.7.0
+pandas>=2.0.0
+numpy>=1.24.0
+Pillow>=10.0.0
+PyYAML>=6.0
+tqdm>=4.65.0
+scipy>=1.11.0
+
+# API deployment
+fastapi>=0.103.0
+uvicorn[standard]>=0.23.0
+python-multipart>=0.0.6
+
+# Optional: Kaggle dataset download
+kaggle>=1.5.16
