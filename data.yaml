@@ -1,0 +1,16 @@
+# Hard Hat Detection — YOLOv8 Dataset Configuration
+# Dataset: https://www.kaggle.com/datasets/andrewmvd/hard-hat-detection
+
+path: dataset_yolo          # root dataset directory (relative to this file)
+train: images/train         # training images
+val: images/val             # validation images
+test: images/test           # test images (optional)
+
+# Number of classes
+nc: 3
+
+# Class names
+names:
+  0: helmet    # Hard hat / PPE worn on head
+  1: head      # Bare head (no helmet — safety violation)
+  2: person    # Full person body
